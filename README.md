@@ -16,5 +16,6 @@
 | 02 | [관리사무소 발송 초안](02-response/management-message.md) · [책임·청구 대응](02-response/strategy.md) |
 | 03 | [수리 범위와 견적 검증](03-estimate/review.md) |
 | 04 | [보험·전문가 상담과 비용 절감](04-consultation/brief.md) · [공식 근거](04-consultation/sources.md) |
+| 05 | [법령·대법원 판결 4건 및 증거보전 검토](05-legal/authorities.md) |
 
 관리사무소와 공단의 회신, 수리 전 증거, 보험 담보, 구체적인 청구액은 현재 미확인이다. 사건별 원본은 접근 제한된 로컬 보관소에 보존한다.
