@@ -1,0 +1,14 @@
+.DS_Store
+/raw/
+/local-only/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.pdf
+*.zip
+*.eml
